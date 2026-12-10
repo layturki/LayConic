@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#421b29">
+
+    <title>Makeup Edit | LayAura</title>
+
+    <link rel="stylesheet" href="makeup.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header" id="top">
+        <div class="header-inner">
+            <button class="menu-button" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="wordmark" href="../index.html">
+                LAYCONIC<span>.</span>
+            </a>
+
+            <nav class="nav main-nav" id="mainNav" aria-label="Primary navigation">
+                <a href="test.html" id="link-test">Find Your Undertone</a>
+                <a href="Hairporosity.html" id="link-porosity">Hair Porosity</a>
+                <a href="makeup.html" id="link-products" class="active">Makeup</a>
+                <a href="colores.html" id="link-palette">Color Palette</a>
+                <a href="haircolors.html" id="link-hair">Hair Colors</a>
+            </nav>
+
+            <button class="language-button" id="langBtn" type="button" aria-label="Switch language">
+                ع
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN PAGE -->
+    <main class="makeup-page">
+
+        <section class="intro-section">
+            <p class="eyebrow" id="eyebrow">THE BEAUTY EDIT</p>
+
+            <h1 id="pageTitle">اختاري جمالك</h1>
+
+            <p id="pageSubtitle">
+                اكتشفي درجات المكياج التي تنسجم مع أندرتون بشرتك.
+            </p>
+
+            <div class="intro-line"></div>
+        </section>
+
+        <!-- PRODUCT SELECTION -->
+        <section class="product-section" id="productSection">
+
+            <div class="section-heading">
+                <span class="section-number">01</span>
+                <div>
+                    <h2 id="productHeading">اختاري المنتج</h2>
+                    <p id="productDescription">ابدئي باختيار نوع المنتج الذي تبحثين عنه.</p>
+                </div>
+            </div>
+
+            <div class="product-grid">
+
+                <!-- FOUNDATION -->
+                <button class="product-card"
+                        type="button"
+                        data-product="foundation">
+
+                    <span class="product-label">01 / FACE</span>
+
+                    <div class="product-image-wrap">
+                        <img src="../assets/foundation-on-transparent-background-free-png.webp"
+                             alt="Foundation"
+                             class="product-image">
+                    </div>
+
+                    <div class="product-info">
+                        <span class="product-category" id="foundationCategory">
+                            BASE MAKEUP
+                        </span>
+
+                        <h3 id="foundationTitle">Foundation</h3>
+
+                        <p id="foundationText">
+                            اكتشفي الفاونديشن المناسب لبشرتك.
+                        </p>
+
+                        <span class="explore-link" id="foundationExplore">
+                            EXPLORE COLLECTION ↗
+                        </span>
+                    </div>
+                </button>
+
+                <!-- CONCEALER -->
+                <button class="product-card"
+                        type="button"
+                        data-product="concealer">
+
+                    <span class="product-label">02 / FACE</span>
+
+                    <div class="product-image-wrap">
+                        <img src="../assets/beige-concealer-tube-with-applicator-and-swatch-on-transparent-background-png.webp"
+                             alt="Concealer"
+                             class="product-image">
+                    </div>
+
+                    <div class="product-info">
+                        <span class="product-category" id="concealerCategory">
+                            COMPLEXION
+                        </span>
+
+                        <h3 id="concealerTitle">Concealer</h3>
+
+                        <p id="concealerText">
+                            اختاري الكونسيلر الأقرب للون بشرتك.
+                        </p>
+
+                        <span class="explore-link" id="concealerExplore">
+                            EXPLORE COLLECTION ↗
+                        </span>
+                    </div>
+                </button>
+
+            </div>
+        </section>
+
+        <!-- UNDERTONE SELECTION -->
+        <section class="undertone-section hidden-section" id="undertoneSection">
+
+            <button class="back-link" id="backToProducts" type="button">
+                <span>←</span>
+                <span id="backProductsText">العودة للمنتجات</span>
+            </button>
+
+            <div class="section-heading">
+                <span class="section-number">02</span>
+                <div>
+                    <h2 id="undertoneHeading">اختاري الأندرتون</h2>
+                    <p id="undertoneDescription">
+                        اختاري الأندرتون الخاص ببشرتك لعرض الدرجات المناسبة.
+                    </p>
+                </div>
+            </div>
+
+            <div class="undertone-grid">
+
+                <button class="undertone-card" data-undertone="Cool" type="button">
+                    <span class="undertone-color cool-color"></span>
+                    <span class="undertone-name" id="coolName">بارد</span>
+                    <span class="undertone-english">COOL</span>
+                </button>
+
+                <button class="undertone-card" data-undertone="Warm" type="button">
+                    <span class="undertone-color warm-color"></span>
+                    <span class="undertone-name" id="warmName">دافئ</span>
+                    <span class="undertone-english">WARM</span>
+                </button>
+
+                <button class="undertone-card" data-undertone="Neutral" type="button">
+                    <span class="undertone-color neutral-color"></span>
+                    <span class="undertone-name" id="neutralName">محايد</span>
+                    <span class="undertone-english">NEUTRAL</span>
+                </button>
+
+                <button class="undertone-card" data-undertone="Olive" type="button">
+                    <span class="undertone-color olive-color"></span>
+                    <span class="undertone-name" id="oliveName">زيتوني</span>
+                    <span class="undertone-english">OLIVE</span>
+                </button>
+
+            </div>
+        </section>
+
+        <!-- SHADES -->
+        <section class="shades-section hidden-section" id="shadesSection">
+
+            <button class="back-link" id="backToUndertones" type="button">
+                <span>←</span>
+                <span id="backUndertonesText">العودة للأندرتونات</span>
+            </button>
+
+            <div class="shades-heading">
+                <p class="eyebrow" id="shadeEyebrow">YOUR SHADE SELECTION</p>
+
+                <h2 id="shadesTitle">الدرجات المناسبة لك</h2>
+
+                <p id="shadesDescription">
+                    هذه مجموعة من الدرجات المقترحة حسب الأندرتون المختار.
+                </p>
+
+                <div class="selected-details">
+                    <span id="selectedProduct"></span>
+                    <span class="detail-divider">|</span>
+                    <span id="selectedUndertone"></span>
+                </div>
+            </div>
+
+            <div class="shades-grid" id="shadesGrid"></div>
+
+            <p class="shade-note" id="shadeNote">
+                الدرجات المعروضة أمثلة توضيحية. يُفضّل تجربة المنتج على البشرة قبل الشراء.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer site-footer--simple">
+        <a class="footer-wordmark" href="../index.html">
+            LAYCONIC<span>.</span>
+        </a>
+
+        <p id="footer-text">
+            THE BEAUTY EDIT — MADE PERSONAL.
+        </p>
+
+        <span id="copyright-text">
+            © 2026 LAYCONIC
+        </span>
+    </footer>
+
+    <script src="makeup.js"></script>
+
+</body>
+</html>

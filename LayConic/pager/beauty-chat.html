@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#421b29">
+  <title>Layconic AI Beauty Assistant | Layconic</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="beauty-chat.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="beauty-chat-page">
+<header class="site-header">
+  <div class="header-inner">
+    <button class="menu-button" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <a class="wordmark" href="../index.html">LAYCONIC<span>.</span></a>
+    <nav class="nav main-nav" id="mainNav" aria-label="Primary navigation">
+      <a href="test.html" data-i18n="navTest">اختبار الأندرتون</a>
+      <a href="Hairporosity.html" data-i18n="navPorosity">مسامية الشعر</a>
+      <a href="colores.html" data-i18n="navPalette">لوحة الألوان</a>
+      <a href="haircolors.html" data-i18n="navHair">ألوان الشعر</a>
+      <a class="active" href="beauty-chat.html" data-i18n="navAi">المساعد الذكي</a>
+    </nav>
+    <button class="language-button" id="langBtn" type="button" aria-label="Switch language">E</button>
+  </div>
+</header>
+
+<main class="assistant-shell">
+  <section class="assistant-intro">
+    <p class="eyebrow" data-i18n="eyebrow">THE PERSONAL BEAUTY EDIT</p>
+    <h1 data-i18n="title">Your beauty, <em>understood.</em></h1>
+    <p data-i18n="subtitle">A personal assistant for your skin undertone and hair porosity. Tell us what you know, and discover a more considered beauty routine.</p>
+    <div class="assistant-tags"><span>UNDERTONE</span><i></i><span>HAIR POROSITY</span><i></i><span>PRODUCT MATCHING</span></div>
+  </section>
+
+  <section class="chat-panel" aria-label="AI beauty chat">
+    <div class="chat-topbar">
+      <div class="assistant-avatar">L<span>✦</span></div>
+      <div class="assistant-identity"><strong>Layconic Assistant</strong><small><span class="online-dot"></span><span data-i18n="online">Here to help you glow</span></small></div>
+      <button id="clearChat" class="clear-chat" type="button" data-i18n="clear">New chat ↻</button>
+    </div>
+    <div class="chat-messages" id="chatMessages" aria-live="polite">
+      <div class="message assistant-message">
+        <div class="message-avatar">L</div>
+        <div class="message-content">
+          <p data-i18n="welcome">أهلاً بك في Layconic ✨ أنا مساعدتك في اختيار منتجات المكياج والعناية بالشعر. هل تعرفين الأندرتون أو مسامية شعرك؟</p>
+          <span class="message-time" data-i18n="now">الآن</span>
+        </div>
+      </div>
+    </div>
+    <div class="quick-prompts" id="quickPrompts">
+      <button type="button" data-prompt="undertone" data-i18n="prompt1">منتجات تناسب الأندرتون</button>
+      <button type="button" data-prompt="porosity" data-i18n="prompt2">منتجات لمسامية شعري</button>
+      <button type="button" data-prompt="unknown" data-i18n="prompt3">ما أعرف نتيجتي</button>
+    </div>
+    <form class="chat-composer" id="chatForm">
+      <input id="chatInput" type="text" autocomplete="off" maxlength="700" placeholder="اكتبي سؤالك عن بشرتك أو شعرك..." aria-label="Your message">
+      <button type="submit" id="sendButton" aria-label="Send message"><span>➤</span></button>
+    </form>
+    <p class="chat-disclaimer" data-i18n="disclaimer">التوصيات إرشادية وتعتمد على المعلومات التي تشاركينها. تحققي دائماً من المكونات وملاءمتها لك.</p>
+  </section>
+  <p class="assistant-footnote" data-i18n="footnote">Your features. Your colors. Your signature.</p>
+</main>
+<script src="beauty-chat.js"></script>
+</body>
+</html>

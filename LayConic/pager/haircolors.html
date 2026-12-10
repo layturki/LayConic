@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" id="html" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#421b29">
+
+    <title>Hair Colors | Layconic</title>
+
+    <link rel="icon" type="image/png" href="../assets/logo.png">
+
+    <!-- Main Website Theme -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- Hair Colors Page -->
+    <link rel="stylesheet" href="haircolors.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Zain:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="haircolors-page">
+
+    <div class="background"></div>
+
+    <!-- HEADER -->
+    <header class="site-header" id="top">
+        <div class="header-inner">
+            <button class="menu-button" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="wordmark" href="../index.html">
+                LAYCONIC<span>.</span>
+            </a>
+
+            <nav class="nav main-nav" id="mainNav" aria-label="Primary navigation">
+                <a href="test.html" id="link-test">Find Your Undertone</a>
+                <a href="Hairporosity.html" id="link-porosity">Hair Porosity</a>
+                <a href="makeup.html" id="link-products">Makeup</a>
+                <a href="colores.html" id="link-palette">Color Palette</a>
+                <a href="haircolors.html" id="link-hair">Hair Colors</a>
+            </nav>
+
+            <button class="language-button" id="langBtn" type="button" aria-label="Switch language">
+                ع
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN PAGE -->
+    <main class="hair-page">
+
+        <section class="hair-intro">
+
+            <span class="intro-eyebrow" id="pageEyebrow">
+                THE HAIR EDIT
+            </span>
+
+            <h1 id="pageTitle">
+                Find Your Perfect Hair Color
+            </h1>
+
+            <p id="pageDescription">
+                Discover hair shades that complement your skin undertone.
+            </p>
+
+            <div class="intro-line"></div>
+
+        </section>
+
+        <!-- UNDERTONE CARDS -->
+        <section class="undertone-section">
+
+            <div class="section-heading">
+                <span id="chooseLabel">01 — CHOOSE YOUR UNDERTONE</span>
+                <p id="chooseDescription">
+                    Select your undertone to explore your recommended hair colors.
+                </p>
+            </div>
+
+            <div class="undertone-cards">
+
+                <!-- COOL -->
+                <button class="undertone-card" type="button" data-undertone="Cool">
+
+                    <span class="undertone-number">01</span>
+
+                    <span class="undertone-icon">❄</span>
+
+                    <h2>Cool</h2>
+
+                    <p id="coolDescription">
+                        Ashy and cool-toned shades.
+                    </p>
+
+                    <span class="view-colors" id="coolView">
+                        Explore shades
+                        <span>↗</span>
+                    </span>
+
+                </button>
+
+                <!-- WARM -->
+                <button class="undertone-card" type="button" data-undertone="Warm">
+
+                    <span class="undertone-number">02</span>
+
+                    <span class="undertone-icon">☀</span>
+
+                    <h2>Warm</h2>
+
+                    <p id="warmDescription">
+                        Golden, honey and copper shades.
+                    </p>
+
+                    <span class="view-colors" id="warmView">
+                        Explore shades
+                        <span>↗</span>
+                    </span>
+
+                </button>
+
+                <!-- NEUTRAL -->
+                <button class="undertone-card" type="button" data-undertone="Neutral">
+
+                    <span class="undertone-number">03</span>
+
+                    <span class="undertone-icon">✦</span>
+
+                    <h2>Neutral</h2>
+
+                    <p id="neutralDescription">
+                        Balanced shades between warm and cool.
+                    </p>
+
+                    <span class="view-colors" id="neutralView">
+                        Explore shades
+                        <span>↗</span>
+                    </span>
+
+                </button>
+
+                <!-- OLIVE -->
+                <button class="undertone-card" type="button" data-undertone="Olive">
+
+                    <span class="undertone-number">04</span>
+
+                    <span class="undertone-icon">✿</span>
+
+                    <h2>Olive</h2>
+
+                    <p id="oliveDescription">
+                        Rich, earthy and balanced shades.
+                    </p>
+
+                    <span class="view-colors" id="oliveView">
+                        Explore shades
+                        <span>↗</span>
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- PALETTE -->
+        <section class="palette-section" id="paletteSection" hidden>
+
+            <div class="palette-header">
+
+                <div>
+                    <span class="palette-eyebrow" id="paletteEyebrow">
+                        YOUR PERSONAL HAIR EDIT
+                    </span>
+
+                    <h2 id="paletteTitle"></h2>
+
+                    <p id="paletteDescription"></p>
+                </div>
+
+                <button type="button" class="close-palette" id="closePalette" aria-label="Close palette">
+                    ×
+                </button>
+
+            </div>
+
+            <!-- LIGHT COLORS -->
+            <div class="shade-group">
+
+                <div class="shade-heading">
+                    <h3 id="lightTitle">Light Shades</h3>
+                    <span id="lightSubtitle">01 — LIGHT</span>
+                </div>
+
+                <div class="hair-color-grid" id="lightColors"></div>
+
+            </div>
+
+            <!-- MEDIUM COLORS -->
+            <div class="shade-group">
+
+                <div class="shade-heading">
+                    <h3 id="mediumTitle">Medium Shades</h3>
+                    <span id="mediumSubtitle">02 — MEDIUM</span>
+                </div>
+
+                <div class="hair-color-grid" id="mediumColors"></div>
+
+            </div>
+
+            <!-- DARK COLORS -->
+            <div class="shade-group">
+
+                <div class="shade-heading">
+                    <h3 id="darkTitle">Dark Shades</h3>
+                    <span id="darkSubtitle">03 — DARK</span>
+                </div>
+
+                <div class="hair-color-grid" id="darkColors"></div>
+
+            </div>
+
+            <!-- NOTE -->
+            <div class="hair-note">
+
+                <span class="note-icon">✦</span>
+
+                <p id="hairNote">
+                    Your undertone is a starting point. Your natural hair color and color history also affect the final result.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER NOTE -->
+    <footer class="site-footer site-footer--simple">
+        <a class="footer-wordmark" href="../index.html">
+            LAYCONIC<span>.</span>
+        </a>
+
+        <p id="footer-text">
+            THE BEAUTY EDIT — MADE PERSONAL.
+        </p>
+
+        <span id="copyright-text">
+            © 2026 LAYCONIC
+        </span>
+    </footer>
+
+    <script src="back-button.js"></script>
+    <script src="haircolors.js"></script>
+
+</body>
+</html>

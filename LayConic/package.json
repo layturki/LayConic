@@ -1,0 +1,12 @@
+{
+  "name": "layconic-beauty-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Layconic website with a secure AI beauty assistant",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
